@@ -1,0 +1,7 @@
+{
+  "name": "GitHub Tools Explorer",
+  "version": "v0.6",
+  "platform": "Windows Setup",
+  "asset": "GitHub-Tools-Explorer-Setup.exe",
+  "sha256": "0cade1216d067000da9cff1b88a7022aad4ee209d890f882b58444b3b4e00896"
+}
